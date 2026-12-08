@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoNest - Sustainable Living</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <a href="#" class="logo">Eco<span>Nest.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#properties">Properties</a>
+            <a href="#why-us">Why Us</a>
+            <a href="#contact" class="nav-button">Get in Touch</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">LIVE CLOSE TO NATURE</span>
+
+            <h1>Find Your Perfect<br>
+                <span>Eco-Friendly Home</span>
+            </h1>
+
+            <p>
+                Discover beautiful sustainable homes designed
+                for comfortable living and a greener future.
+            </p>
+
+            <a href="#properties" class="primary-button">
+                Explore Homes →
+            </a>
+        </div>
+    </section>
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome section" id="about">
+        <div class="welcome-image">
+            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=900"
+                 alt="Beautiful house surrounded by nature">
+        </div>
+
+        <div class="welcome-content">
+            <span class="section-label">WELCOME TO ECONEST</span>
+
+            <h2>Creating a Better Way of Living</h2>
+
+            <p>
+                At EcoNest, we believe that a home should be
+                more than just a place to live. It should be a
+                peaceful space that connects people with nature.
+            </p>
+
+            <p>
+                Explore sustainable homes that combine modern
+                design, comfort and environmental responsibility.
+            </p>
+
+            <a href="#contact" class="text-link">Discover More →</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section">
+        <div class="about-content">
+            <span class="section-label">ABOUT OUR VISION</span>
+
+            <h2>A Greener Future Starts at Home</h2>
+
+            <p>
+                We bring together beautiful architecture and
+                sustainable living to help you find a home
+                that feels truly special.
+            </p>
+
+            <a href="#properties" class="primary-button">
+                View Our Homes
+            </a>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=900"
+                 alt="Modern eco friendly cabin">
+        </div>
+    </section>
+
+    <!-- PROPERTIES SECTION -->
+    <section class="properties section" id="properties">
+
+        <div class="section-heading">
+            <span class="section-label">EXPLORE OUR COLLECTION</span>
+            <h2>Featured Eco Homes</h2>
+            <p>Find a peaceful place to call your own.</p>
+        </div>
+
+        <div class="property-grid">
+
+            <article class="property-card">
+                <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700"
+                     alt="Forest eco home">
+
+                <div class="property-info">
+                    <span class="property-tag">ECO HOME</span>
+                    <h3>Forest Retreat</h3>
+                    <p>A peaceful home surrounded by greenery.</p>
+                    <a href="#contact">Explore Property →</a>
+                </div>
+            </article>
+
+            <article class="property-card">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700"
+                     alt="Mountain cabin">
+
+                <div class="property-info">
+                    <span class="property-tag">NATURE HOME</span>
+                    <h3>Mountain Escape</h3>
+                    <p>Enjoy beautiful views and fresh mountain air.</p>
+                    <a href="#contact">Explore Property →</a>
+                </div>
+            </article>
+
+            <article class="property-card">
+                <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700"
+                     alt="Modern green home">
+
+                <div class="property-info">
+                    <span class="property-tag">MODERN HOME</span>
+                    <h3>Green Living</h3>
+                    <p>Modern comfort with a natural lifestyle.</p>
+                    <a href="#contact">Explore Property →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us section" id="why-us">
+        <div class="section-heading">
+            <span class="section-label">WHY ECONEST</span>
+            <h2>Why Choose Us?</h2>
+        </div>
+
+        <div class="benefit-grid">
+            <div class="benefit">
+                <span>🌿</span>
+                <h3>Eco Friendly</h3>
+                <p>Homes designed with nature in mind.</p>
+            </div>
+
+            <div class="benefit">
+                <span>🏡</span>
+                <h3>Modern Design</h3>
+                <p>Beautiful spaces for modern living.</p>
+            </div>
+
+            <div class="benefit">
+                <span>🤝</span>
+                <h3>Trusted Service</h3>
+                <p>Support throughout your journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+        <div class="contact-content">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Let's Find Your Dream Home</h2>
+            <p>Have questions? Send us a message.</p>
+
+            <form id="contactForm">
+                <input type="text" id="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="email"
+                       placeholder="Your Email" required>
+
+                <textarea id="message" rows="5"
+                          placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="primary-button">
+                    Send Message
+                </button>
+            </form>
+
+            <p id="formMessage" class="form-message"></p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo footer-logo">
+            Eco<span>Nest.</span>
+        </a>
+
+        <p>Building a greener future, one home at a time.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#properties">Properties</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 EcoNest. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
